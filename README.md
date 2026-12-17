@@ -94,6 +94,10 @@ python inference/visualize.py --out outputs/kangaroo                   # rendere
 2. **Infer** runs 4DAnything on the whole clip.
 3. **Visualize** renders the result into videos.
 
+## Experiment B
+
+[Fixed-topology mesh transfer and sampling experiments](scripts/attention_chain/README.md).
+
 ## 🎨 Examples
 
 Outputs of the Quick Start commands. Top: input video, the reconstruction rendered from the input camera, and the reconstruction over the input. Bottom: an orbit around the reconstructed object in the scene.
